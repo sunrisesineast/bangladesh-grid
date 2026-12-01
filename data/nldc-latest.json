@@ -2,71 +2,71 @@
   "source": "https://misc.bpdb.gov.bd/daily-generation-archive",
   "source_name": "NLDC System Summary Report (via BPDB)",
   "timezone": "Asia/Dhaka",
-  "updated_at": "2026-12-01T04:19:40+06:00",
+  "updated_at": "2026-12-01T12:13:41+06:00",
   "current": {
-    "date": "2026-11-29",
-    "source_pdf": "https://misc.bpdb.gov.bd/storage/daily_archive/page_1_20261130_20261130134632.pdf",
+    "date": "2026-11-30",
+    "source_pdf": "https://misc.bpdb.gov.bd/storage/daily_archive/page_1_20261201_20261201105603.pdf",
     "day_peak": {
-      "generation_mw": 11370.96,
-      "demand_mw": 11370.96,
+      "generation_mw": 11527.2,
+      "demand_mw": 11527.2,
       "time": "12:00"
     },
     "evening_peak": {
-      "generation_mw": 12660.91,
-      "demand_mw": 12660.91,
+      "generation_mw": 12632.69,
+      "demand_mw": 12632.69,
       "load_shed_mw": 0.0,
       "time": "18:30"
     },
     "energy": {
-      "generated_gwh": 256.801,
-      "demand_gwh": 256.801,
+      "generated_gwh": 258.779,
+      "demand_gwh": 258.779,
       "unserved_gwh": 0.0
     },
     "zones": [
       {
         "zone": "Dhaka",
         "load_shed_mw": 0.0,
-        "demand_mw": 4924.0
+        "demand_mw": 5018.0
       },
       {
         "zone": "Chattogram",
         "load_shed_mw": 0.0,
-        "demand_mw": 1344.0
+        "demand_mw": 1404.0
       },
       {
         "zone": "Cumilla",
         "load_shed_mw": 0.0,
-        "demand_mw": 1047.0
+        "demand_mw": 1043.0
       },
       {
         "zone": "Mymensingh",
         "load_shed_mw": 0.0,
-        "demand_mw": 950.0
+        "demand_mw": 892.0
       },
       {
         "zone": "Sylhet",
         "load_shed_mw": 0.0,
-        "demand_mw": 445.0
+        "demand_mw": 444.0
       },
       {
         "zone": "Khulna",
         "load_shed_mw": 0.0,
-        "demand_mw": 1314.0
+        "demand_mw": 1295.0
       },
       {
         "zone": "Barishal",
         "load_shed_mw": 0.0,
-        "demand_mw": 333.0
+        "demand_mw": 332.0
       },
       {
         "zone": "Rajshahi",
         "load_shed_mw": 0.0,
-        "demand_mw": 1072.0
+        "demand_mw": 1031.0
       },
       {
         "zone": "Rangpur",
         "load_shed_mw": 0.0,
-        "demand_mw": 772.0
+        "demand_mw": 763.0
       }
     ]
   }
