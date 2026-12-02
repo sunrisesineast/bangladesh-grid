@@ -2,7 +2,7 @@
   "source": "https://misc.bpdb.gov.bd/daily-generation-archive",
   "source_name": "NLDC System Summary Report (via BPDB)",
   "timezone": "Asia/Dhaka",
-  "updated_at": "2026-12-01T12:13:41+06:00",
+  "updated_at": "2026-12-02T12:46:34+06:00",
   "days": [
     {
       "date": "2026-09-04",
@@ -5832,6 +5832,73 @@
           "demand_mw": 763.0
         }
       ]
+    },
+    {
+      "date": "2026-12-01",
+      "source_pdf": "https://misc.bpdb.gov.bd/storage/daily_archive/page_1_20261202_20261202105825.pdf",
+      "day_peak": {
+        "generation_mw": 11452.41,
+        "demand_mw": 11452.41,
+        "time": "12:00"
+      },
+      "evening_peak": {
+        "generation_mw": 12517.08,
+        "demand_mw": 12517.08,
+        "load_shed_mw": 0.0,
+        "time": "18:30"
+      },
+      "energy": {
+        "generated_gwh": 258.573,
+        "demand_gwh": 258.573,
+        "unserved_gwh": 0.0
+      },
+      "zones": [
+        {
+          "zone": "Dhaka",
+          "load_shed_mw": 0.0,
+          "demand_mw": 4952.0
+        },
+        {
+          "zone": "Chattogram",
+          "load_shed_mw": 0.0,
+          "demand_mw": 1320.0
+        },
+        {
+          "zone": "Cumilla",
+          "load_shed_mw": 0.0,
+          "demand_mw": 1013.0
+        },
+        {
+          "zone": "Mymensingh",
+          "load_shed_mw": 0.0,
+          "demand_mw": 919.0
+        },
+        {
+          "zone": "Sylhet",
+          "load_shed_mw": 0.0,
+          "demand_mw": 434.0
+        },
+        {
+          "zone": "Khulna",
+          "load_shed_mw": 0.0,
+          "demand_mw": 1299.0
+        },
+        {
+          "zone": "Barishal",
+          "load_shed_mw": 0.0,
+          "demand_mw": 335.0
+        },
+        {
+          "zone": "Rajshahi",
+          "load_shed_mw": 0.0,
+          "demand_mw": 1063.0
+        },
+        {
+          "zone": "Rangpur",
+          "load_shed_mw": 0.0,
+          "demand_mw": 766.0
+        }
+      ]
     }
   ],
   "fetched_pdfs": [
@@ -5923,6 +5990,7 @@
     "https://misc.bpdb.gov.bd/storage/daily_archive/page_1_20261128_20261129115707.pdf",
     "https://misc.bpdb.gov.bd/storage/daily_archive/page_1_20261129_20261129131627.pdf",
     "https://misc.bpdb.gov.bd/storage/daily_archive/page_1_20261130_20261130134632.pdf",
-    "https://misc.bpdb.gov.bd/storage/daily_archive/page_1_20261201_20261201105603.pdf"
+    "https://misc.bpdb.gov.bd/storage/daily_archive/page_1_20261201_20261201105603.pdf",
+    "https://misc.bpdb.gov.bd/storage/daily_archive/page_1_20261202_20261202105825.pdf"
   ]
 }
