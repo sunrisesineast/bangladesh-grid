@@ -2,7 +2,7 @@
   "source": "https://misc.bpdb.gov.bd/daily-generation-archive",
   "source_name": "NLDC System Summary Report (via BPDB)",
   "timezone": "Asia/Dhaka",
-  "updated_at": "2026-12-03T17:15:14+06:00",
+  "updated_at": "2026-12-06T23:46:40+06:00",
   "days": [
     {
       "date": "2026-09-04",
@@ -5966,6 +5966,207 @@
           "demand_mw": 813.0
         }
       ]
+    },
+    {
+      "date": "2026-12-03",
+      "source_pdf": "https://misc.bpdb.gov.bd/storage/daily_archive/page_1_20261204_20261206104312.pdf",
+      "day_peak": {
+        "generation_mw": 11180.95,
+        "demand_mw": 11180.95,
+        "time": "12:00"
+      },
+      "evening_peak": {
+        "generation_mw": 12458.32,
+        "demand_mw": 12458.32,
+        "load_shed_mw": 0.0,
+        "time": "18:00"
+      },
+      "energy": {
+        "generated_gwh": 255.602,
+        "demand_gwh": 255.602,
+        "unserved_gwh": 0.0
+      },
+      "zones": [
+        {
+          "zone": "Dhaka",
+          "load_shed_mw": 0.0,
+          "demand_mw": 5048.0
+        },
+        {
+          "zone": "Chattogram",
+          "load_shed_mw": 0.0,
+          "demand_mw": 1292.0
+        },
+        {
+          "zone": "Cumilla",
+          "load_shed_mw": 0.0,
+          "demand_mw": 1028.0
+        },
+        {
+          "zone": "Mymensingh",
+          "load_shed_mw": 0.0,
+          "demand_mw": 975.0
+        },
+        {
+          "zone": "Sylhet",
+          "load_shed_mw": 0.0,
+          "demand_mw": 463.0
+        },
+        {
+          "zone": "Khulna",
+          "load_shed_mw": 0.0,
+          "demand_mw": 1331.0
+        },
+        {
+          "zone": "Barishal",
+          "load_shed_mw": 0.0,
+          "demand_mw": 327.0
+        },
+        {
+          "zone": "Rajshahi",
+          "load_shed_mw": 0.0,
+          "demand_mw": 1073.0
+        },
+        {
+          "zone": "Rangpur",
+          "load_shed_mw": 0.0,
+          "demand_mw": 796.0
+        }
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "source_pdf": "https://misc.bpdb.gov.bd/storage/daily_archive/page_1_20261205_20261206110052.pdf",
+      "day_peak": {
+        "generation_mw": 10074.41,
+        "demand_mw": 10074.41,
+        "time": "12:00"
+      },
+      "evening_peak": {
+        "generation_mw": 10644.78,
+        "demand_mw": 10644.78,
+        "load_shed_mw": 0.0,
+        "time": "18:30"
+      },
+      "energy": {
+        "generated_gwh": 230.394,
+        "demand_gwh": 230.394,
+        "unserved_gwh": 0.0
+      },
+      "zones": [
+        {
+          "zone": "Dhaka",
+          "load_shed_mw": 0.0,
+          "demand_mw": 3765.0
+        },
+        {
+          "zone": "Chattogram",
+          "load_shed_mw": 0.0,
+          "demand_mw": 1170.0
+        },
+        {
+          "zone": "Cumilla",
+          "load_shed_mw": 0.0,
+          "demand_mw": 918.0
+        },
+        {
+          "zone": "Mymensingh",
+          "load_shed_mw": 0.0,
+          "demand_mw": 874.0
+        },
+        {
+          "zone": "Sylhet",
+          "load_shed_mw": 0.0,
+          "demand_mw": 412.0
+        },
+        {
+          "zone": "Khulna",
+          "load_shed_mw": 0.0,
+          "demand_mw": 1161.0
+        },
+        {
+          "zone": "Barishal",
+          "load_shed_mw": 0.0,
+          "demand_mw": 312.0
+        },
+        {
+          "zone": "Rajshahi",
+          "load_shed_mw": 0.0,
+          "demand_mw": 958.0
+        },
+        {
+          "zone": "Rangpur",
+          "load_shed_mw": 0.0,
+          "demand_mw": 692.0
+        }
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "source_pdf": "https://misc.bpdb.gov.bd/storage/daily_archive/page_1_20261206_20261206124156.pdf",
+      "day_peak": {
+        "generation_mw": 10262.67,
+        "demand_mw": 10262.67,
+        "time": "12:00"
+      },
+      "evening_peak": {
+        "generation_mw": 12066.83,
+        "demand_mw": 12066.83,
+        "load_shed_mw": 0.0,
+        "time": "18:30"
+      },
+      "energy": {
+        "generated_gwh": 237.792,
+        "demand_gwh": 237.792,
+        "unserved_gwh": 0.0
+      },
+      "zones": [
+        {
+          "zone": "Dhaka",
+          "load_shed_mw": 0.0,
+          "demand_mw": 4640.0
+        },
+        {
+          "zone": "Chattogram",
+          "load_shed_mw": 0.0,
+          "demand_mw": 1169.0
+        },
+        {
+          "zone": "Cumilla",
+          "load_shed_mw": 0.0,
+          "demand_mw": 972.0
+        },
+        {
+          "zone": "Mymensingh",
+          "load_shed_mw": 0.0,
+          "demand_mw": 936.0
+        },
+        {
+          "zone": "Sylhet",
+          "load_shed_mw": 0.0,
+          "demand_mw": 470.0
+        },
+        {
+          "zone": "Khulna",
+          "load_shed_mw": 0.0,
+          "demand_mw": 1307.0
+        },
+        {
+          "zone": "Barishal",
+          "load_shed_mw": 0.0,
+          "demand_mw": 344.0
+        },
+        {
+          "zone": "Rajshahi",
+          "load_shed_mw": 0.0,
+          "demand_mw": 1033.0
+        },
+        {
+          "zone": "Rangpur",
+          "load_shed_mw": 0.0,
+          "demand_mw": 772.0
+        }
+      ]
     }
   ],
   "fetched_pdfs": [
@@ -6059,6 +6260,9 @@
     "https://misc.bpdb.gov.bd/storage/daily_archive/page_1_20261130_20261130134632.pdf",
     "https://misc.bpdb.gov.bd/storage/daily_archive/page_1_20261201_20261201105603.pdf",
     "https://misc.bpdb.gov.bd/storage/daily_archive/page_1_20261202_20261202105825.pdf",
-    "https://misc.bpdb.gov.bd/storage/daily_archive/page_1_20261203_20261203134016.pdf"
+    "https://misc.bpdb.gov.bd/storage/daily_archive/page_1_20261203_20261203134016.pdf",
+    "https://misc.bpdb.gov.bd/storage/daily_archive/page_1_20261204_20261206104312.pdf",
+    "https://misc.bpdb.gov.bd/storage/daily_archive/page_1_20261205_20261206110052.pdf",
+    "https://misc.bpdb.gov.bd/storage/daily_archive/page_1_20261206_20261206124156.pdf"
   ]
 }
