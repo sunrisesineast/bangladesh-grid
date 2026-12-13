@@ -2,7 +2,7 @@
   "source": "https://erp.powergrid.gov.bd/w/generations/view_generations",
   "source_name": "Power Grid Bangladesh PLC",
   "timezone": "Asia/Dhaka",
-  "updated_at": "2026-12-13T08:52:34+06:00",
+  "updated_at": "2026-12-13T23:37:59+06:00",
   "days": [
     {
       "date": "2015-04-19",
@@ -63531,18 +63531,18 @@
     },
     {
       "date": "2026-12-13",
-      "n": 3,
-      "generation_mw": 9296.67,
-      "gas": 4010.67,
-      "liquid_fuel": 25.0,
-      "coal": 3661.67,
-      "hydro": 42.0,
-      "solar": 0.0,
-      "wind": 20.67,
+      "n": 23,
+      "generation_mw": 10096.7,
+      "gas": 3965.35,
+      "liquid_fuel": 311.78,
+      "coal": 4141.52,
+      "hydro": 41.74,
+      "solar": 53.0,
+      "wind": 5.13,
       "bheramara": 0.0,
-      "tripura": 863.0,
-      "adani": 74.67,
-      "nepal": 599.0
+      "tripura": 863.17,
+      "adani": 81.65,
+      "nepal": 633.35
     }
   ]
 }
