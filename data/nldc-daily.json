@@ -2,7 +2,7 @@
   "source": "https://misc.bpdb.gov.bd/daily-generation-archive",
   "source_name": "NLDC System Summary Report (via BPDB)",
   "timezone": "Asia/Dhaka",
-  "updated_at": "2026-12-15T18:16:51+06:00",
+  "updated_at": "2026-12-17T21:44:02+06:00",
   "days": [
     {
       "date": "2026-09-04",
@@ -6770,6 +6770,140 @@
           "demand_mw": 804.0
         }
       ]
+    },
+    {
+      "date": "2026-12-15",
+      "source_pdf": "https://misc.bpdb.gov.bd/storage/daily_archive/page_1_20261216_20261217103242.pdf",
+      "day_peak": {
+        "generation_mw": 10848.72,
+        "demand_mw": 10848.72,
+        "time": "12:00"
+      },
+      "evening_peak": {
+        "generation_mw": 11909.02,
+        "demand_mw": 11909.02,
+        "load_shed_mw": 0.0,
+        "time": "18:30"
+      },
+      "energy": {
+        "generated_gwh": 270.588,
+        "demand_gwh": 270.686,
+        "unserved_gwh": 0.098
+      },
+      "zones": [
+        {
+          "zone": "Dhaka",
+          "load_shed_mw": 0.0,
+          "demand_mw": 4494.0
+        },
+        {
+          "zone": "Chattogram",
+          "load_shed_mw": 0.0,
+          "demand_mw": 1232.0
+        },
+        {
+          "zone": "Cumilla",
+          "load_shed_mw": 0.0,
+          "demand_mw": 971.0
+        },
+        {
+          "zone": "Mymensingh",
+          "load_shed_mw": 0.0,
+          "demand_mw": 917.0
+        },
+        {
+          "zone": "Sylhet",
+          "load_shed_mw": 0.0,
+          "demand_mw": 412.0
+        },
+        {
+          "zone": "Khulna",
+          "load_shed_mw": 0.0,
+          "demand_mw": 1290.0
+        },
+        {
+          "zone": "Barishal",
+          "load_shed_mw": 0.0,
+          "demand_mw": 313.0
+        },
+        {
+          "zone": "Rajshahi",
+          "load_shed_mw": 0.0,
+          "demand_mw": 1076.0
+        },
+        {
+          "zone": "Rangpur",
+          "load_shed_mw": 0.0,
+          "demand_mw": 776.0
+        }
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "source_pdf": "https://misc.bpdb.gov.bd/storage/daily_archive/page_1_20261217_20261217110430.pdf",
+      "day_peak": {
+        "generation_mw": 9350.15,
+        "demand_mw": 9350.15,
+        "time": "12:00"
+      },
+      "evening_peak": {
+        "generation_mw": 10207.38,
+        "demand_mw": 10207.38,
+        "load_shed_mw": 0.0,
+        "time": "19:00"
+      },
+      "energy": {
+        "generated_gwh": 218.085,
+        "demand_gwh": 218.085,
+        "unserved_gwh": 0.0
+      },
+      "zones": [
+        {
+          "zone": "Dhaka",
+          "load_shed_mw": 0.0,
+          "demand_mw": 3250.0
+        },
+        {
+          "zone": "Chattogram",
+          "load_shed_mw": 0.0,
+          "demand_mw": 1006.0
+        },
+        {
+          "zone": "Cumilla",
+          "load_shed_mw": 0.0,
+          "demand_mw": 954.0
+        },
+        {
+          "zone": "Mymensingh",
+          "load_shed_mw": 0.0,
+          "demand_mw": 845.0
+        },
+        {
+          "zone": "Sylhet",
+          "load_shed_mw": 0.0,
+          "demand_mw": 398.0
+        },
+        {
+          "zone": "Khulna",
+          "load_shed_mw": 0.0,
+          "demand_mw": 1197.0
+        },
+        {
+          "zone": "Barishal",
+          "load_shed_mw": 0.0,
+          "demand_mw": 322.0
+        },
+        {
+          "zone": "Rajshahi",
+          "load_shed_mw": 0.0,
+          "demand_mw": 1011.0
+        },
+        {
+          "zone": "Rangpur",
+          "load_shed_mw": 0.0,
+          "demand_mw": 714.0
+        }
+      ]
     }
   ],
   "fetched_pdfs": [
@@ -6875,6 +7009,8 @@
     "https://misc.bpdb.gov.bd/storage/daily_archive/page_1_20261212_20261213105937.pdf",
     "https://misc.bpdb.gov.bd/storage/daily_archive/page_1_20261213_20261213133408.pdf",
     "https://misc.bpdb.gov.bd/storage/daily_archive/page_1_20261214_20261214131531.pdf",
-    "https://misc.bpdb.gov.bd/storage/daily_archive/page_1_20261215_20261215140234.pdf"
+    "https://misc.bpdb.gov.bd/storage/daily_archive/page_1_20261215_20261215140234.pdf",
+    "https://misc.bpdb.gov.bd/storage/daily_archive/page_1_20261216_20261217103242.pdf",
+    "https://misc.bpdb.gov.bd/storage/daily_archive/page_1_20261217_20261217110430.pdf"
   ]
 }
